@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@theme {
+  --color-gold: #c9a84c;
+  --color-gold-dim: #a88a35;
+  --color-gold-bright: #e0be5a;
+  --color-dark-bg: #0a0a0f;
+  --color-dark-surface: #121218;
+  --color-dark-card: #16161e;
+  --color-dark-border: #222233;
+  --color-dark-hover: #1c1c28;
+  --color-text-primary: #e8e8ef;
+  --color-text-secondary: #888899;
+  --color-text-dim: #555566;
+  --color-correct: #2d8a4e;
+  --color-correct-light: #34a85a;
+  --color-incorrect: #8a2d3b;
+  --color-incorrect-light: #a63a4a;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', 'Space Grotesk', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-dark-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-dark-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-dim);
+}
